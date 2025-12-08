@@ -2,7 +2,7 @@ import React from 'react'
 
 const Login = () => {
   return (
-    <div className='flex flex-col'>
+    <div className='flex flex-col text-white'>
       <div className='flex items-center flex-col gap-2'>
         <h1 className='text-4xl font-bold mb-6'> Login </h1>
         <input className='border-0 border-b-2 focus:outline-none rounded-none w-1/3 p-2 placeholder:text-center' type="text" placeholder='UserName' />

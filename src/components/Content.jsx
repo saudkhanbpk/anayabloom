@@ -4,7 +4,7 @@ import { ChevronLeft , ChevronRight } from 'lucide-react'
 const Sale = () => {
   return (
     <div className='flex flex-col'>
-        <div className='flex flex-col gap-6 absolute top-50 left-80'>
+        <div className='flex flex-col gap-6 absolute top-50 left-90'>
             <h2 className='text-4xl font-bold px-40'> NOVEMBER SALE </h2>
             <h1 className='text-8xl font-bold'> FLAT 30% OFF </h1>
             <h2 className='text-2xl font-bold px-40'> LIVE ONLINE & IN-STORES </h2>

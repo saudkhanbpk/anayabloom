@@ -1,6 +1,7 @@
 import { Square, Columns2, Grid2X2, ListFilter  } from "lucide-react"
 import { useState } from "react";
-import Filter from "./Filter";
+import Filter from "../Filter";
+import Footer2 from "../../components/Footer2";
 
 const Men = () => {
 
@@ -114,7 +115,7 @@ const Men = () => {
             <h2 className="cursor-pointer hover:font-semibold"> T-Shirts </h2>
         </div>
 
-        <div className={`grid ${column == 4 ? 'grid-cols-4' : `${column == 2 ? 'grid-cols-2' : 'grid-cols-6' }`} w-full h-100 box-border`}>
+        <div className={`grid ${column == 4 ? 'grid-cols-4' : `${column == 2 ? 'grid-cols-2' : 'grid-cols-6' }`} w-full min-h-screen box-border`}>
             {pictures.map((picture,index) => (
                 <div key={index} className={`${index > 3 ? 'border border-t-0 border-r-0' : 'border border-r-0' }`}> 
                     <img src={picture.img} alt="" className="w-full h-100 object-cover" />
@@ -126,6 +127,7 @@ const Men = () => {
                 </div>
             ))}
         </div>
+        <Footer2 />
     </div>
   )
 }
