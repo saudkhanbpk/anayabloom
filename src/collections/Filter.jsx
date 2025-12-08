@@ -41,9 +41,7 @@ const Filter = ({show,onClose}) => {
             <div key={index} className="flex justify-between mx-8 space-y-4 text-xs">
                 <h2> {data.name} </h2> <ChevronDown size={14} />
             </div>
-        ))}
-
-        
+        ))}     
         
     </div>
   )
